@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <header>
+    <h1>Gideon Amusan - Personal CV</h1>
+    <nav>
+        <span><a href="../index.html">Home</a> | <a href="education.html">Education</a> | <a href="contact.html">Contact</a></span>
+    </nav>
+   </header>
+   <hr>
+   <main>
+    <section>
+        <h2>Contact Me</h2>
+        <p>Feel free to get in touch using the details below or by filling out the form</p>
+        <p>Email: <a href="mail:gideonadepegba2019@gmail.com"></a>gideonadepegba2019@gmail.com</p>
+        <p>Social: <a href="">LinkedIn</a> | <a href="">Github</a> | <a href="">Twitter</a></p>
+        <hr>
+    </section>
+    <form action="contact.html" method="get">
+        <label for="name">Name:</label><br>
+        <input type="text" id="name" name="name" required><br><br>
+        <label for="email">Email:</label><br>
+        <input type="email" id="email" name="email" required><br><br>
+        <label for="contactReason">Reason for contacting:</label><br>
+        <input type="radio" id="contactReason" name="contactReason" required value="general-enquiry"> General enquiry <br>
+        <input type="radio" name="contactReason" required value="job-opportunity"> Job opportunity <br>
+        <input type="radio" name="contactReason" required value="freelance-work"> Freelance work <br><br>
+        <label for="findMe">How did you find me?</label><br>
+        <select name="findMe" id="findMe">
+            <option value="">Please Select</option>
+            <option value="github">Github</option>
+            <option value="facebook">Facebook</option>
+            <option value="linkedin">LinkedIn</option>
+            <option value="twitter">Twitter</option>
+            <option value="instagram">Instagram</option>
+            <option value="recommendation">Recommendation</option>
+        </select><br><br>
+        <label for="message">Message</label><br>
+        <textarea name="message" id="message" cols="70" rows="10"></textarea><br>
+        <button>Send Message</button>
+    </form>
+   </main>
+
+</body>
+</html>
